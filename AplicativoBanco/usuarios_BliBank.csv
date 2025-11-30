@@ -1,0 +1,2 @@
+nome,sobrenome,email,senha,cpf,tipo,saldo,status_cartao,limite_cartao,divida_cartao,limite_requerido,solicitar_encerramento
+Oi,Oi,be@a.com,12345678,123.456.789-12,cliente,0.00,nenhum,0.00,0.00,0.00,False
